@@ -44,7 +44,7 @@ O Google Drive é opcional. Os backups locais e a linha do tempo funcionam offli
 
 ## Créditos
 
-**RENNPZZ** · Criação e direção do produto  
-**Nyx** · Assistente de IA em arquitetura, engenharia e testes
+**RENNPZZ** · Criação, direção do produto, arquitetura e engenharia originais do Bonfire  
+**Nyx** · Assistente de IA nas melhorias posteriores e nos testes
 
 [Histórico de versões](https://github.com/rennpz/Bonfire/releases) · [Privacidade](https://bonfirebyrennpzz.netlify.app/privacy) · [Termos de serviço](https://bonfirebyrennpzz.netlify.app/terms)
