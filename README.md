@@ -3,12 +3,12 @@
 <p align="center"><strong>Guarde um save antes do chefe final. Volte a ele quando quiser.</strong></p>
 <p align="center">
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-1677C8?style=flat-square">
-  <img alt="Versão 0.0.12" src="https://img.shields.io/badge/Vers%C3%A3o-v0.0.12-E94725?style=flat-square">
+  <img alt="Versão 0.0.13" src="https://img.shields.io/badge/Vers%C3%A3o-v0.0.13-E94725?style=flat-square">
   <img alt="Google Drive opcional" src="https://img.shields.io/badge/Google%20Drive-opcional-15805D?style=flat-square">
 </p>
 <p align="center">
-  <a href="https://github.com/rennpz/Bonfire/releases/download/v0.0.12/Bonfire-v0.0.12-Instalador.exe"><strong>Baixar instalador para Windows</strong></a> ·
-  <a href="https://github.com/rennpz/Bonfire/releases/download/v0.0.12/Bonfire-v0.0.12-Portatil.zip">Baixar versão portátil</a> ·
+  <a href="https://github.com/rennpz/Bonfire/releases/download/v0.0.13/Bonfire-v0.0.13-Instalador.exe"><strong>Baixar instalador para Windows</strong></a> ·
+  <a href="https://github.com/rennpz/Bonfire/releases/download/v0.0.13/Bonfire-v0.0.13-Portatil.zip">Baixar versão portátil</a> ·
   <a href="https://github.com/rennpz/Bonfire/releases/latest">Notas da versão mais recente</a>
 </p>
 
@@ -23,7 +23,7 @@ O **Bonfire** organiza os backups de cada jogo em uma linha do tempo. Se o jogo 
 | Usar o Bonfire no dia a dia | **Instalador (.exe)** | Execute o instalador e siga as instruções. |
 | Usar sem instalar | **Portátil (.zip)** | Extraia a pasta inteira e abra `EasySaveBKP.exe`. Esse é o nome do executável do Bonfire. |
 
-Os executáveis da v0.0.12 ainda não têm assinatura digital. Na [página da versão](https://github.com/rennpz/Bonfire/releases/tag/v0.0.12), você encontra o arquivo `SHA256SUMS.txt` para conferir os downloads. Os arquivos **Source code** do GitHub não contêm o aplicativo.
+Os executáveis da v0.0.13 ainda não têm assinatura digital. Na [página da versão](https://github.com/rennpz/Bonfire/releases/tag/v0.0.13), você encontra o arquivo `SHA256SUMS.txt` para conferir os downloads. Os arquivos **Source code** do GitHub não contêm o aplicativo.
 
 ## Seu primeiro backup
 
@@ -35,7 +35,19 @@ Os executáveis da v0.0.12 ainda não têm assinatura digital. Na [página da ve
 
 - **Auto-Save por jogo** — ative a opção na Timeline para criar cópias ao abrir o jogo, em intervalos durante a partida e ao sair.
 - **Configurações gráficas** — guarde seus ajustes separadamente antes de testar outra configuração.
-- **Google Drive opcional** — os backups locais funcionam sem conta Google. Para guardar uma cópia na nuvem, escolha uma pasta sincronizada pelo Drive para computador. A conexão direta na v0.0.12 exige importar uma configuração de cliente OAuth para desktop no primeiro acesso.
+
+## Google Drive opcional
+
+O backup local e a linha do tempo funcionam sem conta Google. Para levar seus saves para outro PC, basta autorizar o Google Drive no navegador. Você não precisa criar uma conta no Bonfire nem importar um arquivo JSON.
+
+1. Em **Configurações → Salvar na Nuvem**, ative o Google Drive e clique em **Entrar com Google**.
+2. Escolha sua conta no navegador e volte ao Bonfire. Clique em **Sincronizar Tudo Agora**.
+3. Antes de trocar de computador, confira se as cópias aparecem na pasta **BONFIRE Saves** do seu Drive.
+4. No novo PC, conecte a mesma conta, clique em **Baixar da Nuvem** e confira os backups na linha do tempo do jogo.
+
+Se preferir, você também pode selecionar uma pasta sincronizada pelo Google Drive para computador.
+
+[Site oficial](https://bonfirebyrennpzz.netlify.app/) · [Política de privacidade](https://bonfirebyrennpzz.netlify.app/privacy) · [Termos de serviço](https://bonfirebyrennpzz.netlify.app/terms)
 
 ## Como voltar a um save anterior?
 
