@@ -47,6 +47,4 @@ O Google Drive é opcional. Os backups locais e a linha do tempo funcionam offli
 **RENNPZZ** · Engenheiro-chefe e diretor de produto e de UI/UX  
 **Nyx** · Engenheira e arquiteta de software
 
-Criação, arquitetura e engenharia originais do Bonfire por **RENNPZZ**.
-
 [Histórico de versões](https://github.com/rennpz/Bonfire/releases) · [Privacidade](https://bonfirebyrennpzz.netlify.app/privacy) · [Termos de serviço](https://bonfirebyrennpzz.netlify.app/terms)
